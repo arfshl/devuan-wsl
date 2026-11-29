@@ -36,8 +36,10 @@ jobs:
           path: devuan-amd64.wsl
 
   build-arm64:
-    runs-on: ubuntu-26.04-arm
+    runs-on: ubuntu-latest
     steps:
+      - name: Set up QEMU
+        uses: docker/setup-qemu-action@v4
       - name: Checkout Repository
         uses: actions/checkout@v7
         with:
