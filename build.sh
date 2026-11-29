@@ -2,7 +2,6 @@
 
 # export the env
 export RELEASE=$(curl -s http://deb.devuan.org/merged/dists/stable/Release | grep "Codename" | cut -d' ' -f2)
-ARCH=$(uname -m)
 case "$ARCH" in
     x86_64) ARCH=amd64 ;;
     amd64) ARCH=amd64 ;;
